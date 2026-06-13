@@ -1,0 +1,8 @@
+streamlit
+groq>=0.28.0
+requests
+pandas
+numpy
+pillow
+tavily-python
+ddgs
