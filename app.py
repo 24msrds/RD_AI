@@ -1188,8 +1188,8 @@ for msg in st.session_state.messages:
                      width=280, caption=msg.get("img_name",""))
 
 # ── Publish sessions to JS + render input bar ──────
-_publish_sessions_to_js()
-st.components.v1.html(INPUT_HTML, height=160, scrolling=False)
+# _publish_sessions_to_js()
+# st.components.v1.html(INPUT_HTML, height=160, scrolling=False)
 
 # ── Hidden Streamlit chat input ──────────────────
 user_text_raw = st.chat_input("Ask anything...")
