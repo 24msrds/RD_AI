@@ -51,13 +51,29 @@ except ImportError:
     PDF_OK = False
 
 # ── Page config ───────────────────────────────────
+RD_FAVICON = (
+    "data:image/svg+xml,"
+    "%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E"
+    "%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%230c0c0c'/%3E"
+    "%3Cellipse%20cx='50'%20cy='56'%20rx='28'%20ry='22'%20fill='none'%20stroke='%2310a37f'%20stroke-width='2.2'/%3E"
+    "%3Cpath%20d='M22%2048%20Q28%2028%2050%2024%20Q72%2028%2078%2048'%20fill='none'%20stroke='%2310a37f'%20stroke-width='2.2'/%3E"
+    "%3Cellipse%20cx='36'%20cy='46'%20rx='9'%20ry='6.5'%20fill='%2310a37f'%20opacity='.9'/%3E"
+    "%3Cellipse%20cx='36'%20cy='46'%20rx='4.5'%20ry='3.5'%20fill='%23000'/%3E"
+    "%3Ccircle%20cx='38'%20cy='44'%20r='1.5'%20fill='%233aba78'/%3E"
+    "%3Cellipse%20cx='64'%20cy='46'%20rx='9'%20ry='6.5'%20fill='%2310a37f'%20opacity='.9'/%3E"
+    "%3Cellipse%20cx='64'%20cy='46'%20rx='4.5'%20ry='3.5'%20fill='%23000'/%3E"
+    "%3Ccircle%20cx='66'%20cy='44'%20r='1.5'%20fill='%233aba78'/%3E"
+    "%3Cpath%20d='M38%2064%20Q50%2070%2062%2064'%20fill='none'%20stroke='%2310a37f'%20stroke-width='1.8'%20stroke-linecap='round'/%3E"
+    "%3Ccircle%20cx='50'%20cy='58'%20r='1.2'%20fill='%2310a37f'%20opacity='.5'/%3E"
+    "%3C/svg%3E"
+)
+
 st.set_page_config(
     page_title="RD AI by Rahul Dominick",
-    page_icon="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230c0c0c'/><ellipse cx='50' cy='56' rx='28' ry='22' fill='none' stroke='%2310a37f' stroke-width='2.2'/><path d='M22 48 Q28 28 50 24 Q72 28 78 48' fill='none' stroke='%2310a37f' stroke-width='2.2'/><ellipse cx='36' cy='46' rx='9' ry='6.5' fill='%2310a37f' opacity='.9'/><ellipse cx='36' cy='46' rx='4.5' ry='3.5' fill='%23000'/><circle cx='38' cy='44' r='1.5' fill='%233aba78'/><ellipse cx='64' cy='46' rx='9' ry='6.5' fill='%2310a37f' opacity='.9'/><ellipse cx='64' cy='46' rx='4.5' ry='3.5' fill='%23000'/><circle cx='66' cy='44' r='1.5' fill='%233aba78'/><path d='M38 64 Q50 70 62 64' fill='none' stroke='%2310a37f' stroke-width='1.8' stroke-linecap='round'/><circle cx='50' cy='58' r='1.2' fill='%2310a37f' opacity='.5'/></svg>",
+    page_icon=RD_FAVICON,
     layout="centered",
     initial_sidebar_state="collapsed"
 )
-
 # ── CSS ───────────────────────────────────────────
 st.markdown("""
 <style>
@@ -164,7 +180,7 @@ pre code{color:#a8b0c0!important;background:transparent!important;padding:0!impo
 @keyframes fadeUp{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}
 @keyframes logoPulse{0%,100%{box-shadow:0 0 0 1px #10a37f28,0 0 20px #10a37f15}50%{box-shadow:0 0 0 1px #10a37f50,0 0 36px #10a37f28}}
 @keyframes rp{0%,100%{opacity:1}50%{opacity:0.3}}
-::-webkit-scrollbar{width:3px;}::-webkit-scrollbar-thumb{background:#1a1a1a;border-radius:4px;}
+html, body {background:#0c0c0c!important;} [data-testid="stHeader"]{background:#0c0c0c!important;height:0!important;min-height:0!important;} [data-testid="stToolbar"]{display:none!important;} [data-testid="stDecoration"]{display:none!important;} [data-testid="stStatusWidget"]{display:none!important;} [data-testid="stAppViewBlockContainer"]{background:#0c0c0c!important;} [data-testid="stBottomBlockContainer"]{background:#0c0c0c!important;} [data-testid="stBottom"]{background:#0c0c0c!important;} .main{background:#0c0c0c!important;} section.main{background:#0c0c0c!important;}
 </style>
 """, unsafe_allow_html=True)
 
