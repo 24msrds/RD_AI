@@ -62,7 +62,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
-*,html,body,[class*="css"]{font-family:'Space Grotesk',sans-serif!important;background:#0c0c0c!important;color:#c8c8c8!important;}
+html,body,.stApp,[data-testid="stAppViewContainer"],[data-testid="stMain"]{font-family:'Space Grotesk',sans-serif!important;background:#0c0c0c!important;color:#c8c8c8!important;}
 #MainMenu,footer,header{visibility:hidden;}
 .block-container{max-width:760px!important;padding:0 1.2rem 160px!important;margin:0 auto!important;}
 .topbar{position:fixed;top:0;left:0;right:0;height:54px;background:rgba(12,12,12,0.99);backdrop-filter:blur(20px);border-bottom:1px solid #161616;display:flex;align-items:center;justify-content:space-between;padding:0 1.4rem;z-index:1000;}
