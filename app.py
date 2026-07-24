@@ -1,6 +1,6 @@
 """
 RD AI — Built by Rahul Dominick
-Data Science Graduate At Jain University Bangalore India· Born 01 August 2003
+Data Science Graduate At Jain University Bangalore India· 
 Multi-source RAG + Vision + Document Processing + Live Web Search
 """
 
@@ -95,7 +95,7 @@ pre code{color:#a8b0c0!important;background:transparent!important;padding:0!impo
 [data-testid="stMetricLabel"]{color:#2e2e2e!important;font-size:0.68rem!important;}
 [data-testid="stExpander"]{background:#0e0e0e!important;border:1px solid #161616!important;border-radius:12px!important;}
 [data-testid="stFileUploader"]{background:#0e0e0e!important;border:1px dashed #1a1a1a!important;border-radius:12px!important;}
-.wc{display:flex;flex-direction:column;align-items:center;padding:2.5rem 1rem 0.5rem;text-align:center;animation:fadeUp 0.5s ease;}
+.wc{display:flex;flex-direction:column;align-items:center;padding:2.5rem 1rem 0.5rem;text-align:center;opacity:1;animation:fadeUp 0.5s ease;animation-fill-mode:both;}
 .rd-logo-big{width:82px;height:82px;background:linear-gradient(135deg,#10a37f 0%,#0a6e58 55%,#064d3f 100%);border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 1.4rem;box-shadow:0 0 0 1px #10a37f30,0 0 60px #10a37f18;animation:logoPulse 3s ease-in-out infinite;}
 .rl-big-t{font-size:1.65rem;font-weight:800;color:#fff;letter-spacing:-1px;line-height:1;}
 .rl-big-s{font-size:0.36rem;font-weight:600;color:rgba(255,255,255,0.5);letter-spacing:2.5px;text-transform:uppercase;margin-top:2px;}
@@ -161,7 +161,7 @@ pre code{color:#a8b0c0!important;background:transparent!important;padding:0!impo
 @keyframes orbSpin{from{transform:rotate(0deg) scaleX(1.35);}to{transform:rotate(360deg) scaleX(1.35);}}
 @keyframes coreGlow{0%,100%{box-shadow:0 0 0 0 #10a37f50;background:#10a37f;}50%{box-shadow:0 0 8px 3px #10a37f30;background:#3aba78;}}
 @keyframes textFade{0%,100%{opacity:0.4;}50%{opacity:1;}}
-@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}
 @keyframes logoPulse{0%,100%{box-shadow:0 0 0 1px #10a37f28,0 0 20px #10a37f15}50%{box-shadow:0 0 0 1px #10a37f50,0 0 36px #10a37f28}}
 @keyframes rp{0%,100%{opacity:1}50%{opacity:0.3}}
 ::-webkit-scrollbar{width:3px;}::-webkit-scrollbar-thumb{background:#1a1a1a;border-radius:4px;}
