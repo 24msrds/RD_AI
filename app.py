@@ -62,7 +62,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
-html,body,.stApp,[data-testid="stAppViewContainer"],[data-testid="stMain"]{font-family:'Space Grotesk',sans-serif!important;background:#0c0c0c!important;color:#c8c8c8!important;}
+html,body,.stApp,[data-testid="stAppViewContainer"],[data-testid="stMain"],[data-testid="stMainBlockContainer"]{font-family:'Space Grotesk',sans-serif!important;background:#0c0c0c!important;color:#c8c8c8!important;}
 #MainMenu,footer,header{visibility:hidden;}
 .block-container{max-width:760px!important;padding:0 1.2rem 160px!important;margin:0 auto!important;}
 .topbar{position:fixed;top:0;left:0;right:0;height:54px;background:rgba(12,12,12,0.99);backdrop-filter:blur(20px);border-bottom:1px solid #161616;display:flex;align-items:center;justify-content:space-between;padding:0 1.4rem;z-index:1000;}
@@ -130,6 +130,7 @@ pre code{color:#a8b0c0!important;background:transparent!important;padding:0!impo
 .rag-badge{font-size:0.6rem;padding:1px 7px;border-radius:10px;flex-shrink:0;}
 .rag-badge.ok{background:#0f2a18;color:#3aba78;border:1px solid #1a4028;}
 .rag-badge.err{background:#2a1010;color:#a04040;border:1px solid #3a1818;}
+/* Import chips inside RAG panel */
 .rag-imports{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid #181818;}
 .rag-import-chip{display:inline-flex;align-items:center;gap:6px;background:#111;border:1px solid #1e1e1e;border-radius:8px;padding:4px 8px 4px 10px;font-size:0.7rem;color:#888;font-family:'JetBrains Mono',monospace;}
 .rag-import-chip-thumb{width:28px;height:28px;object-fit:cover;border-radius:4px;border:1px solid #222;}
@@ -147,6 +148,8 @@ pre code{color:#a8b0c0!important;background:transparent!important;padding:0!impo
 .no-result-banner{background:#1a0a0a;border:1px solid #3a1a1a;border-radius:10px;padding:12px 16px;margin:6px 0 10px;font-size:0.8rem;color:#a04040;}
 .feat-row{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:1.6rem;}
 .feat-pill{font-size:0.67rem;color:#252525;padding:3px 12px;border:1px solid #141414;border-radius:20px;font-family:'JetBrains Mono',monospace;}
+
+/* ── Alien Orb thinking animation ── */
 .alien-orb-wrap{display:inline-flex;align-items:center;gap:14px;padding:6px 0;}
 .alien-orb{width:40px;height:40px;border-radius:50%;background:#0c0c0c;border:1px solid #10a37f20;position:relative;flex-shrink:0;}
 .orb-ring{position:absolute;border-radius:50%;border:1.2px solid #10a37f;top:50%;left:50%;transform-origin:0 0;}
@@ -164,6 +167,7 @@ pre code{color:#a8b0c0!important;background:transparent!important;padding:0!impo
 ::-webkit-scrollbar{width:3px;}::-webkit-scrollbar-thumb{background:#1a1a1a;border-radius:4px;}
 </style>
 """, unsafe_allow_html=True)
+
 # ── SVG icon helpers ──────────────────────────────
 def svg_icon(path_d, size=14, stroke="#888", fill="none", stroke_width="1.8"):
     return (f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="{fill}" '
@@ -1184,8 +1188,8 @@ for msg in st.session_state.messages:
                      width=280, caption=msg.get("img_name",""))
 
 # ── Publish sessions to JS + render input bar ──────
-# _publish_sessions_to_js()
-# st.components.v1.html(INPUT_HTML, height=160, scrolling=False)
+_publish_sessions_to_js()
+st.components.v1.html(INPUT_HTML, height=160, scrolling=False)
 
 # ── Hidden Streamlit chat input ──────────────────
 user_text_raw = st.chat_input("Ask anything...")
