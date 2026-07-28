@@ -1,11 +1,10 @@
 <div align="center">
-
 <img src="https://raw.githubusercontent.com/24msrds/RD_AI/main/ai.png" width="120" alt="RD AI Logo"/>
 
 # RD AI
 ### Multi-Modal AI Assistant — Free & Open Source
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-10a37f?style=for-the-badge&logoColor=white)](https://24msrds-rd-ai-app-qqlobk.streamlit.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-10a37f?style=for-the-badge&logoColor=white)](https://rahul-dominick-7.streamlit.app)
 [![GitHub](https://img.shields.io/badge/GitHub-24msrds%2FRD__AI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24msrds/RD_AI)
 [![Built by](https://img.shields.io/badge/Built%20by-Rahul%20Dominick-10a37f?style=for-the-badge)](https://github.com/24msrds)
 
@@ -23,7 +22,6 @@
 <div align="center">
 
 ![RD AI Welcome Screen](https://raw.githubusercontent.com/24msrds/RD_AI/main/ai.png)
-
 ![RD AI Chat](https://raw.githubusercontent.com/24msrds/RD_AI/main/image.png)
 
 </div>
@@ -33,6 +31,8 @@
 ## ✨ What is RD AI?
 
 RD AI is a free, premium-grade multi-modal AI assistant built with Streamlit and powered by Groq's ultra-fast LLaMA models. It combines live web search, image vision, document processing, and conversational AI into one seamless dark-themed interface.
+
+**🔗 Live App:** [rahul-dominick-7.streamlit.app](https://rahul-dominick-7.streamlit.app)
 
 ---
 
@@ -92,7 +92,3 @@ Get your free key at: https://console.groq.com/keys
 ```bash
 streamlit run app.py
 ```
-
----
-
-
